@@ -1,0 +1,21 @@
+/* .syne-mono-regular {
+  font-family: "Syne Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+body {
+	font-family: "Syne Mono", monospace;
+}
+
+.messages .info {
+  color: blue;
+}
+
+.messages .success {
+	color: green;
+}
+
+.messages .error {
+	color: red;
+}

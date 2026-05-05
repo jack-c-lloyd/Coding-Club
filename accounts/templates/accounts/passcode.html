@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Passcode{% endblock %}
+{% block content %}
+	<h2>Passcode</h2>
+	{% if passcode %}
+		<p>{{ date }}<br/><strong>{{ passcode }}</strong></p>
+	{% else %}
+		<p>Oh No! There's no passcode...</p>
+		<p>**Grabs your leg and checks under your shoes**</p>
+		<p>Yep. It's not here.</p>
+	{% endif %}
+{% endblock %}

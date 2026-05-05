@@ -1,0 +1,22 @@
+<header>
+	<nav>
+		<h1>Coding Club @ Hazelwick School</h1>
+		{% if user.is_authenticated %}
+			<ul>
+				<li><a href="{% url 'accounts:dashboard' %}">Dashboard</a></li>
+				{% if user.is_staff %}
+					<li><a href="{% url 'accounts:passcode' %}">Passcode</a></li>
+				{% endif %}
+			</ul>
+			<form action="{% url 'logout' %}" method="post">
+				{% csrf_token %}
+				<button type="submit">Log Out</button>
+			</form>
+		{% else %}
+			<ul>
+				<li><a href="{% url 'accounts:signup' %}">Sign Up</a></li>
+				<li><a href="{% url 'accounts:login' %}">Log In</a></li>
+			</ul>
+		{% endif %}
+	</nav>
+</header>

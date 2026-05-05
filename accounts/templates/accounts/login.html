@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Log In{% endblock %}
+{% block content %}
+	<h2>Log In</h2>
+	<p>Enter the username and password of your account to log in.</p>
+	<form method="post">
+		{% csrf_token %}
+		<label for="id_username">Username:</label>
+		<input type="text" name="username" id="id_username" value="{{ request.POST.username }}" required>
+		<br/>
+		<label for="id_password">Password:</label>
+		<input type="password" name="password" id="id_password" required>
+		<br/>
+		<button type="submit">Log In</button>
+	</form>
+	<p><a href="{% url 'password_reset' %}">Reset Password</a></p>
+{% endblock %}
